@@ -6,6 +6,8 @@ I built and maintain the digital signage system for the lobby TV at Alter Motion
 
 [Watch the 32-second demo](./alter-motion-signage-demo.mp4?raw=true). It follows one playlist from the scheduling dashboard to the lobby TV and shows the screen advancing to the next slide.
 
+[Development evidence](./development-evidence.md) includes the original Grok Build test record, selected Kotlin changes, and the verified fingerprint of the 1.2.1 store APK.
+
 ## How it works
 
 The web dashboard uses a FastAPI and SQLite backend to manage media and schedules. I can assign a playlist to the lobby screen, set its dates and times, and let a holiday playlist take priority over the daily rotation. The Android TV player downloads the assigned media and plays it from a local cache if the network connection drops.
