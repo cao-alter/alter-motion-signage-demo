@@ -1,0 +1,23 @@
+# Alter Motion In-Store Signage
+
+I built and maintain the digital signage system for the lobby TV at Alter Motion, a sports recovery studio in Shanghai. The team can schedule photos and videos from a web dashboard, and the TV plays the assigned content automatically.
+
+## Demo
+
+[Watch the 32-second demo](./alter-motion-signage-demo.mp4?raw=true). It follows one playlist from the scheduling dashboard to the lobby TV and shows the screen advancing to the next slide.
+
+## How it works
+
+The web dashboard uses a FastAPI and SQLite backend to manage media and schedules. I can assign a playlist to the lobby screen, set its dates and times, and let a holiday playlist take priority over the daily rotation. The Android TV player downloads the assigned media and plays it from a local cache if the network connection drops.
+
+In one studio rollout, I published 46 images and two silent videos across the daily rotation and five themed schedules, including two holiday takeovers.
+
+## How I used Grok Bot and Grok Build
+
+I used Grok Bot during development to troubleshoot fullscreen playback and installation on the studio's 4K TV. After launch, I used it to investigate an issue reported at the studio.
+
+### Fixing an offline warning that stayed on screen
+
+On December 8, 2026, I reported that the TV's offline warning sometimes stayed visible after the connection recovered. Grok Bot checked the sync logs and handed the Android fix to a Grok Build cloud agent. On an Android emulator running version 1.2.0, the warning was still visible 75 seconds after the backend came back, even after two successful syncs. The agent found that advancing the slideshow canceled the warning's hide timer.
+
+For version 1.2.1, the agent gave the warning a separate timer and made it disappear as soon as live sync recovered. The agent verified the fix on the emulator. Grok Bot then installed the update on the lobby TV and confirmed the player started.
