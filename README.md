@@ -23,3 +23,9 @@ I used Grok Bot during development to troubleshoot fullscreen playback and insta
 On December 8, 2026, I reported that the TV's offline warning sometimes stayed visible after the connection recovered. Grok Bot checked the sync logs and handed the Android fix to a Grok Build cloud agent. On an Android emulator running version 1.2.0, the warning was still visible 75 seconds after the backend came back, even after two successful syncs. The agent found that advancing the slideshow canceled the warning's hide timer.
 
 For version 1.2.1, the agent gave the warning a separate timer and made it disappear as soon as live sync recovered. The agent verified the fix on the emulator. Grok Bot then installed the update on the lobby TV and confirmed the player started.
+
+## How I’ll Keep Using Grok
+
+I plan to keep using Grok Bot and Grok Build to keep Alter Motion’s lobby display running reliably, handle day-to-day maintenance, and build new features. I also want Grok Bot to take on more of the work behind what plays on the screen, from refreshing the media library to planning in-store campaigns and preparing seasonal playlists.
+
+What I like about the Grok platform is that I can use it for both the technical work and the creative work behind the display. Grok is easy to brainstorm with when I’m planning an event or shaping an idea. Grok Build makes it easier to understand the code, make a focused change, and test it. Grok Bot is especially useful for keeping a job moving when it takes several steps. When I reported the offline warning on the lobby TV, Grok Bot helped investigate and coordinate the work, and Grok Build helped turn that report into a tested update we installed at the studio. That’s the workflow I want to keep using as the project grows.
